@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة قدراتي | اختبارات القدرات العامة التجريبية</title>
+  <meta name="description" content="منصة عربية مجانية لطلاب وطالبات المملكة العربية السعودية للتدريب على اختبار القدرات العامة (المسار العلمي والأدبي) بـ 120 سؤالاً و5 أقسام وتصحيح فوري." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">قدراتي</span>
+          <span class="brand-sub">اختبار القدرات العامة</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-nav="home">الرئيسية</a>
+        <a href="#history" class="nav-link" data-nav="history">نتائجي السابقة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="userBadgeContainer" class="user-badge-container"></div>
+        <button class="btn btn-primary btn-sm hide-mobile" id="navStartBtn" type="button">
+          ابدأ اختبار جديد
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" class="mobile-nav-link" data-nav="home">الرئيسية</a>
+      <a href="#history" class="mobile-nav-link" data-nav="history">نتائجي السابقة</a>
+      <button class="btn btn-primary btn-block" id="mobileStartBtn" type="button">ابدأ اختبار جديد</button>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main id="appMain" class="app-main">
+    <!-- Rendered dynamically by app.js -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="appFooter">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>منصة قدراتي</strong>
+        <p>منصة مجانية بالكامل للتدريب على اختبار القدرات العامة (المسار العلمي والأدبي) وفق النظام الحقيقي لقياس.</p>
+      </div>
+      <div class="footer-meta">
+        <span>مجاني 100%</span>
+        <span>•</span>
+        <span>120 سؤالاً في 5 أقسام</span>
+        <span>•</span>
+        <span>© <span id="footerYear">2026</span> قدراتي</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Root -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" id="modalDialog" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modalTitle">عنوان</h3>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts loaded in dependency order -->
+  <script defer src="js/questions-data.js"></script>
+  <script defer src="js/auto-generator.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/test-engine.js"></script>
+  <script defer src="js/ui-home.js"></script>
+  <script defer src="js/ui-test.js"></script>
+  <script defer src="js/ui-admin.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

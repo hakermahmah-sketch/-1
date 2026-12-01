@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>منصة قدراتي | جاري التحويل...</title>
+  <script>
+    (function () {
+      var path = window.location.pathname || '/';
+      if (/\/admin-login\/?$/i.test(path)) {
+        var base = path.replace(/\/admin-login\/?$/i, '/');
+        window.location.replace(base + '#admin-login');
+        return;
+      }
+      var parts = path.split('/').filter(Boolean);
+      var repoBase = parts.length > 0 && window.location.hostname.endsWith('github.io')
+        ? '/' + parts[0] + '/'
+        : '/';
+      window.location.replace(repoBase);
+    })();
+  </script>
+</head>
+<body></body>
+</html>
